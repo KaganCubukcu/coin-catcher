@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🪙 Coin Catcher</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="game-container">
+        <div class="game-header">
+            <div class="score-display">
+                <span>🪙</span>
+                <span id="score">0</span>
+            </div>
+            <div class="game-title">✨ Coin Catcher ✨</div>
+            <div class="lives-display">
+                <span class="heart" id="heart1">❤️</span>
+                <span class="heart" id="heart2">❤️</span>
+                <span class="heart" id="heart3">❤️</span>
+            </div>
+        </div>
+        <canvas id="gameCanvas" width="800" height="500"></canvas>
+        <div class="instructions">🎮 Mouse veya ← → ok tuşları ile sepeti kontrol et</div>
+    </div>
+
+    <div class="game-over-overlay" id="gameOverOverlay">
+        <div class="game-over-content">
+            <div class="game-over-title">💀 GAME OVER 💀</div>
+            <div class="final-score">Skorun: <span id="finalScore">0</span> 🪙</div>
+            <button class="restart-btn" onclick="restartGame()">🔄 Tekrar Oyna</button>
+            <a href="https://buymeacoffee.com/kagancubukcu" target="_blank" class="coffee-btn">☕ Geliştiriciye Kahve Ismarla</a>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
